@@ -1,0 +1,2 @@
+# ptatpa-glosy
+glosy pta
